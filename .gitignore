@@ -1,0 +1,38 @@
+# Saídas geradas por SQL*Plus / SQLcl / SQL Developer
+*.lst
+*.log
+spool/
+saida/
+output/
+*.out
+
+# Arquivos de exportação e dumps (nunca versionar dados exportados)
+*.dmp
+*.exp
+expdat.dmp
+
+# Credenciais e variáveis de ambiente locais
+.env
+.env.*
+!.env.example
+*credential*
+*senha*
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos de editores e IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
