@@ -62,6 +62,9 @@ projeto-oracle-plsql/
 ├── README.md
 ├── RESUMO_CURRICULO.md          # bullets prontos para currículo/LinkedIn
 ├── GUIA_DO_PROJETO.md           # guia de estudo para entrevistas
+├── validacao/                   # verificações estáticas executáveis (sem Oracle)
+│   ├── README.md
+│   └── verificar_estatico.py
 └── sql/
     ├── 01_schema.sql            # DDL: 8 tabelas, constraints, índices, comentários
     ├── 02_dados_exemplo.sql     # massa realista e coerente (30 clientes, 24 produtos,
@@ -69,6 +72,20 @@ projeto-oracle-plsql/
     ├── 03_plsql.sql             # PACKAGE PKG_VENDAS + 2 triggers
     └── 04_consultas_relatorios.sql  # 7 relatórios gerenciais em SQL
 ```
+
+## Validação estática (sem Oracle)
+
+Antes de rodar num banco, dá para conferir a consistência interna do
+projeto (schema × carga × package × relatórios × README) com um script
+que só usa Python 3:
+
+```bash
+python3 validacao/verificar_estatico.py
+```
+
+São 9 checagens; o script sai com código 1 se encontrar problemas.
+Detalhes e o estado atual em [`validacao/README.md`](validacao/README.md).
+Isto é validação estática — nenhum SQL/PL-SQL é executado por ele.
 
 ## Como rodar
 
